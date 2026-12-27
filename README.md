@@ -28,3 +28,7 @@ git push -u origin main
 ```
 
 Then point `COVERS_BASE_URL=https://cdn.jsdelivr.net/gh/<owner>/<repo>@main` (or raw GitHub URL).
+
+---
+
+Built by [CompanyCompanyCompany](https://companycompany.company) (`* not an actual company`) · [Discord](https://discord.companycompany.company) · [X (@notarealco)](https://x.com/notarealco)
